@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:09:55.588Z",
+  "updatedAt": "2026-12-01T20:10:54.076Z",
   "categories": [
     {
       "id": "ai",
@@ -6287,6 +6287,28 @@
       "makerUrl": "https://www.shymea.com",
       "icon": "https://www.shymea.com/icon-512.png",
       "addedAt": "2026-11-29T20:13:06.000Z"
+    },
+    {
+      "id": "sidekick-for-google-tasks",
+      "name": "Sidekick for Google Tasks",
+      "url": "https://heysidekick.app/cyber-week/?utm_source=boltai&utm_medium=directory&utm_campaign=black-friday-2026",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $6",
+      "description": "Your Google Tasks float on the Mac desktop as small cards beside your work, synced with Google Tasks everywhere.",
+      "code": "CYBERWEEK",
+      "prices": [
+        {
+          "plan": "Premium (one-time)",
+          "after": 6
+        }
+      ],
+      "starts": "2026-11-27",
+      "ends": "2026-12-05",
+      "makerUrl": "https://heysidekick.app/",
+      "addedAt": "2026-12-01T20:10:42.000Z"
     },
     {
       "id": "sidenotes",

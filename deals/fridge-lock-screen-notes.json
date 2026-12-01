@@ -1,11 +1,18 @@
 {
   "name": "Fridge: Lock Screen Notes",
   "url": "https://apps.apple.com/app/id6794317782?pt=128535281&ct=bf26-mac-black-friday",
-  "platforms": ["iOS"],
-  "category": "productivity",
+  "platforms": [
+    "iOS"
+  ],
+  "category": "launch",
   "description": "Put a shopping list or to-do note on your iPhone Lock Screen and tick items off without unlocking. Share lists with family.",
-  "discount": "Lifetime $2.99",
-  "prices": [{ "plan": "Fridge Plus Lifetime", "after": 2.99 }],
+  "discount": "Launch price $2.99",
+  "prices": [
+    {
+      "plan": "Fridge Plus Lifetime",
+      "after": 2.99
+    }
+  ],
   "terms": "Free download. Fridge Plus Lifetime is a one-time in-app purchase, no code needed. iPhone, iOS 18+. US price; other countries vary.",
   "ends": "2026-12-01",
   "maker": "Sushil Kumar",

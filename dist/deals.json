@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:56:14.882Z",
+  "updatedAt": "2026-12-01T04:56:36.551Z",
   "categories": [
     {
       "id": "ai",
@@ -1219,6 +1219,22 @@
       "makerUrl": "https://getclearpane.app",
       "icon": "https://getclearpane.app/img/clearpane-512.png",
       "addedAt": "2026-11-29T10:48:41.000Z"
+    },
+    {
+      "id": "clip-keyboard",
+      "name": "Clip Keyboard: Paste Snippets",
+      "url": "https://apps.apple.com/us/app/clip-keyboard-paste-snippets/id1543660502",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "productivity",
+      "discount": "75–80% off first period",
+      "description": "A keyboard for text you type often, like addresses, account numbers and email openers, pasted with one tap.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-04",
+      "terms": "Free download. App Store introductory offer on the Pro/Plus subscription, no code. New subscribers only; renews at the regular price.",
+      "maker": "Leeo",
+      "addedAt": "2026-12-01T04:56:26.000Z"
     },
     {
       "id": "cloister-ink",
@@ -2755,6 +2771,22 @@
       "addedAt": "2026-11-20T04:42:48.000Z"
     },
     {
+      "id": "goldweek",
+      "name": "Goldweek - PTO and Vacation",
+      "url": "https://apps.apple.com/us/app/goldweek-pto-and-vacation/id6755983135",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "productivity",
+      "discount": "75–80% off first period",
+      "description": "Pairs public holidays with weekends to show which days off stretch your PTO the furthest.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-04",
+      "terms": "Free download. App Store introductory offer on the Pro/Plus subscription, no code. New subscribers only; renews at the regular price.",
+      "maker": "Leeo",
+      "addedAt": "2026-12-01T04:56:26.000Z"
+    },
+    {
       "id": "goodtask",
       "name": "GoodTask",
       "url": "https://forum.goodtaskapp.com/t/black-friday-sale-2026/3550",
@@ -4229,6 +4261,22 @@
       "addedAt": "2026-11-28T02:18:40.000Z"
     },
     {
+      "id": "not-my-tempo",
+      "name": "Not My Tempo: Voice Metronome",
+      "url": "https://apps.apple.com/us/app/not-my-tempo-voice-metronome/id6781537149",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "utilities",
+      "discount": "75–80% off first period",
+      "description": "A metronome you run by voice: say start or faster without taking your hands off the instrument.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-04",
+      "terms": "Free download. App Store introductory offer on the Pro/Plus subscription, no code. New subscribers only; renews at the regular price.",
+      "maker": "Leeo",
+      "addedAt": "2026-12-01T04:56:26.000Z"
+    },
+    {
       "id": "notchet",
       "name": "Notchet",
       "url": "https://aqibjaved.dev/apps/notchet/?ref=bf-gh-longseespace",
@@ -5405,6 +5453,22 @@
       "addedAt": "2026-11-16T02:41:09.000Z"
     },
     {
+      "id": "rereminder",
+      "name": "Rereminder: Presentation Timer",
+      "url": "https://apps.apple.com/us/app/rereminder-presentation-timer/id6752551268",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "productivity",
+      "discount": "75–80% off first period",
+      "description": "A timer for talks, meetings and workouts that warns you at set points before time runs out.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-04",
+      "terms": "Free download. App Store introductory offer on the Pro/Plus subscription, no code. New subscribers only; renews at the regular price.",
+      "maker": "Leeo",
+      "addedAt": "2026-12-01T04:56:26.000Z"
+    },
+    {
       "id": "resizable-calculator-pro",
       "name": "Resizable Calculator Pro",
       "url": "https://apps.apple.com/app/id1421995280",
@@ -5903,6 +5967,22 @@
       "ends": "2026-12-01",
       "terms": "Valid through December 1, 2026 (Pacific Time), while redemptions last. US prices shown; local prices and availability may vary.",
       "addedAt": "2026-11-22T14:10:12.000Z"
+    },
+    {
+      "id": "sekki",
+      "name": "Sekki: Photo Food Diary",
+      "url": "https://apps.apple.com/us/app/sekki-photo-food-diary/id6755164924",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "health",
+      "discount": "75–80% off first period",
+      "description": "A photo food diary: take one photo before you eat and the meal is logged.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-04",
+      "terms": "Free download. App Store introductory offer on the Pro/Plus subscription, no code. New subscribers only; renews at the regular price.",
+      "maker": "Leeo",
+      "addedAt": "2026-12-01T04:56:26.000Z"
     },
     {
       "id": "selfos",

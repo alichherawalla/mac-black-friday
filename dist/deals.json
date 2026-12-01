@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:57:07.325Z",
+  "updatedAt": "2026-12-01T04:57:30.879Z",
   "categories": [
     {
       "id": "ai",
@@ -4420,6 +4420,28 @@
       "maker": "Psychosonic Consulting",
       "makerUrl": "https://psychosonicconsulting.com",
       "addedAt": "2026-11-22T23:10:35.000Z"
+    },
+    {
+      "id": "off-grid-ai-pro",
+      "name": "Off Grid AI Pro",
+      "url": "https://getoffgridai.co/pro/",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "category": "ai",
+      "description": "Private AI on your own Mac and iPhone: bot-free meeting notes, dictation into any app, writing help, screen memory, clipboard history and local AI chat.",
+      "discount": "42% off",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 69,
+          "after": 39.99
+        }
+      ],
+      "terms": "No code needed, applied at checkout. One key covers up to 5 devices, also Windows, Linux and Android. Also $7.99/month. Can end at any time.",
+      "ends": "2026-12-01",
+      "addedAt": "2026-12-01T04:57:21.000Z"
     },
     {
       "id": "oil-studio",

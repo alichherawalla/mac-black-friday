@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T14:11:22.619Z",
+  "updatedAt": "2026-11-30T23:10:50.934Z",
   "categories": [
     {
       "id": "ai",
@@ -194,6 +194,37 @@
       "ends": "2026-11-30",
       "icon": "https://appgridmac.com/wp-content/uploads/2026/03/app-icon.png",
       "addedAt": "2026-11-20T05:20:46.000Z"
+    },
+    {
+      "id": "apprankhero",
+      "name": "AppRankHero",
+      "url": "https://apprankhero.com/pricing?utm_source=boltai&utm_medium=deal&utm_campaign=black_friday_2026",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "developer",
+      "description": "Native Mac app for ASO that tracks your App Store and Google Play keyword ranks every morning, with keyword research and an MCP server.",
+      "discount": "30% off first year",
+      "code": "BLACKFRIDAY30",
+      "prices": [
+        {
+          "plan": "Pro yearly, first year",
+          "before": 49.99,
+          "after": 34.99
+        },
+        {
+          "plan": "Studio yearly, first year",
+          "before": 124.99,
+          "after": 87.49
+        }
+      ],
+      "ends": "2026-12-01",
+      "starts": "2026-11-25",
+      "terms": "Annual Pro and Studio plans, first year. Enter the code at checkout. Free plan for 1 app stays free. We are the makers.",
+      "maker": "DedalDev",
+      "makerUrl": "https://apprankhero.com",
+      "icon": "https://apprankhero.com/apprankhero-icon.png",
+      "addedAt": "2026-11-29T17:15:38.000Z"
     },
     {
       "id": "architect-room-scan-design",
@@ -1119,6 +1150,29 @@
       "addedAt": "2026-11-29T11:11:56.000Z"
     },
     {
+      "id": "clean-house",
+      "name": "Clean House",
+      "url": "https://cleanhousemac.com/?utm_source=mac-black-friday#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Mac storage cleaner that explains every file before it goes: what made it, if it comes back, if it's safe. Trash-only, with undo.",
+      "discount": "Launch price $6.99",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 9.99,
+          "after": 6.99
+        }
+      ],
+      "terms": "One-time purchase, no subscription. Free to scan; first 5 GB of cleaning free. macOS 15+.",
+      "ends": "2026-12-01",
+      "maker": "Shiva Chandra",
+      "makerUrl": "https://cleanhousemac.com",
+      "addedAt": "2026-11-30T14:36:07.000Z"
+    },
+    {
       "id": "cleanclip",
       "name": "CleanClip",
       "url": "https://pricing.cleanclip.cc/src",
@@ -1310,6 +1364,28 @@
       "starts": "2026-11-12",
       "terms": "BLACK2026FRIDAY50; automatically applied on the website; 2026-11-12 to 2026-12-01",
       "addedAt": "2026-11-09T13:20:24.000Z"
+    },
+    {
+      "id": "copyfern",
+      "name": "Copyfern",
+      "url": "https://codethere.gumroad.com/l/Copyfern/CPFBF2026",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $12.99",
+      "description": "Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection.",
+      "code": "CPFBF2026",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 19.99,
+          "after": 12.99
+        }
+      ],
+      "ends": "2026-12-04",
+      "makerUrl": "https://copyfern.com",
+      "addedAt": "2026-11-29T23:11:35.000Z"
     },
     {
       "id": "copypasta",
@@ -3116,6 +3192,31 @@
       "makerUrl": "https://juxtacode.app",
       "icon": "https://juxtacode.app/favicon/apple-touch-icon.png",
       "addedAt": "2026-11-09T13:25:17.000Z"
+    },
+    {
+      "id": "kanko",
+      "name": "Kanko",
+      "url": "https://getkanko.com/?utm_source=boltai&utm_medium=directory&utm_campaign=kanko-cyber-monday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Mark part of your Mac screen with numbered dots and one note per dot. Kanko copies one prompt for your AI coding agent. Everything stays on your Mac.",
+      "discount": "Cyber Monday price $5",
+      "prices": [
+        {
+          "plan": "License (one-time)",
+          "before": 12,
+          "after": 5
+        }
+      ],
+      "terms": "No code, applied at checkout. Then the $12 launch price returns, and $19 after Dec 24. 14-day free trial, no account. Apple silicon, macOS 26 or newer.",
+      "starts": "2026-11-30",
+      "ends": "2026-12-04",
+      "maker": "Drew Schulz",
+      "makerUrl": "https://getkanko.com",
+      "icon": "https://getkanko.com/kanko-icon.png",
+      "addedAt": "2026-11-30T23:10:37.000Z"
     },
     {
       "id": "keygengo",
@@ -5899,6 +6000,30 @@
       "starts": "2026-11-12",
       "terms": "BLACK2026FRIDAY50; automatically applied on the website; 2026-11-12 to 2026-12-01",
       "addedAt": "2026-11-09T13:20:24.000Z"
+    },
+    {
+      "id": "shymea-birth-chart-astrology",
+      "name": "Shymea: Birth Chart Astrology",
+      "url": "https://www.shymea.com/pricing/",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "other",
+      "description": "Western astrology from your exact birth chart (NASA JPL DE442): compatibility, horary, astrocartography and an AI astrologer.",
+      "discount": "33% off first year",
+      "prices": [
+        {
+          "plan": "Premium yearly, first year",
+          "before": 89.99,
+          "after": 59.99
+        }
+      ],
+      "terms": "New subscribers on iPhone. Applied automatically in the App Store, no code. Renews at $89.99/year. US price, local prices vary.",
+      "ends": "2026-12-02",
+      "maker": "Shymea",
+      "makerUrl": "https://www.shymea.com",
+      "icon": "https://www.shymea.com/icon-512.png",
+      "addedAt": "2026-11-29T20:13:06.000Z"
     },
     {
       "id": "sidenotes",

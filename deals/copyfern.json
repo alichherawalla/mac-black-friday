@@ -1,0 +1,20 @@
+{
+  "name": "Copyfern",
+  "url": "https://codethere.gumroad.com/l/Copyfern/CPFBF2026",
+  "platforms": [
+    "macOS"
+  ],
+  "category": "launch",
+  "discount": "Launch price $12.99",
+  "description": "Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection.",
+  "code": "CPFBF2026",
+  "prices": [
+    {
+      "plan": "Lifetime",
+      "before": 19.99,
+      "after": 12.99
+    }
+  ],
+  "ends": "2026-12-04",
+  "makerUrl": "https://copyfern.com"
+}

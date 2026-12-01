@@ -1,0 +1,19 @@
+{
+  "name": "AppRankHero",
+  "url": "https://apprankhero.com/pricing?utm_source=boltai&utm_medium=deal&utm_campaign=black_friday_2026",
+  "platforms": ["macOS"],
+  "category": "developer",
+  "description": "Native Mac app for ASO that tracks your App Store and Google Play keyword ranks every morning, with keyword research and an MCP server.",
+  "discount": "30% off first year",
+  "code": "BLACKFRIDAY30",
+  "prices": [
+    { "plan": "Pro yearly, first year", "before": 49.99, "after": 34.99 },
+    { "plan": "Studio yearly, first year", "before": 124.99, "after": 87.49 }
+  ],
+  "ends": "2026-12-01",
+  "starts": "2026-11-25",
+  "terms": "Annual Pro and Studio plans, first year. Enter the code at checkout. Free plan for 1 app stays free. We are the makers.",
+  "maker": "DedalDev",
+  "makerUrl": "https://apprankhero.com",
+  "icon": "https://apprankhero.com/apprankhero-icon.png"
+}

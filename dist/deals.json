@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T04:56:36.551Z",
+  "updatedAt": "2026-12-01T04:57:07.325Z",
   "categories": [
     {
       "id": "ai",
@@ -2744,6 +2744,29 @@
       "starts": "2026-11-27",
       "ends": "2026-11-30",
       "addedAt": "2026-11-10T02:19:43.000Z"
+    },
+    {
+      "id": "fridge-lock-screen-notes",
+      "name": "Fridge: Lock Screen Notes",
+      "url": "https://apps.apple.com/app/id6794317782?pt=128535281&ct=bf26-mac-black-friday",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "launch",
+      "description": "Put a shopping list or to-do note on your iPhone Lock Screen and tick items off without unlocking. Share lists with family.",
+      "discount": "Launch price $2.99",
+      "prices": [
+        {
+          "plan": "Fridge Plus Lifetime",
+          "after": 2.99
+        }
+      ],
+      "terms": "Free download. Fridge Plus Lifetime is a one-time in-app purchase, no code needed. iPhone, iOS 18+. US price; other countries vary.",
+      "ends": "2026-12-01",
+      "maker": "Sushil Kumar",
+      "makerUrl": "https://sushilkumar.me/projects/fridge",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/e2/2b/49/e22b493f-38fc-2824-bec4-8d50d3ca448c/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-12-01T04:56:53.000Z"
     },
     {
       "id": "glifa",
@@ -6291,6 +6314,31 @@
       "makerUrl": "https://sightlinemac.com",
       "icon": "https://sightlinemac.com/assets/icon.png",
       "addedAt": "2026-11-22T15:04:08.000Z"
+    },
+    {
+      "id": "silver-black-white-camera",
+      "name": "SILVER: Black & White Camera",
+      "url": "https://apps.apple.com/app/id6813106996?pt=128535281&ct=bf26-mac-black-friday",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "design",
+      "description": "A black-and-white film camera with six free films and a private photo journal. No account, no ads, no subscription.",
+      "discount": "40% off SILVER Pro",
+      "prices": [
+        {
+          "plan": "SILVER Pro (one-time)",
+          "before": 4.99,
+          "after": 2.99
+        }
+      ],
+      "terms": "Free download. SILVER Pro is a one-time in-app purchase, no code needed. US price; other countries vary.",
+      "ends": "2026-12-01",
+      "maker": "Sushil Kumar",
+      "makerUrl": "https://sushilkumar.me/silver",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/39/18/20/391820bd-84bd-06f9-26a4-7f2e654cf412/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-12-01T04:56:53.000Z"
     },
     {
       "id": "simpleumsafe",

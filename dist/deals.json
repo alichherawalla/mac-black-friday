@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T20:10:54.076Z",
+  "updatedAt": "2026-12-01T23:11:12.343Z",
   "categories": [
     {
       "id": "ai",
@@ -100,6 +100,30 @@
       "starts": "2026-11-27",
       "terms": "Direct purchase from the website; yearly discount applies to the first year; 2026-11-27 to 2026-11-30",
       "addedAt": "2026-11-09T13:20:10.000Z"
+    },
+    {
+      "id": "agentig",
+      "name": "agentig",
+      "url": "https://agentig.app/#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Native Git client with a built-in terminal where Claude Code and Codex run, beside a line-by-line review of what they change.",
+      "discount": "Launch price $55.99/yr",
+      "prices": [
+        {
+          "plan": "Annual, first year",
+          "before": 79.99,
+          "after": 55.99
+        }
+      ],
+      "terms": "30% off the first year of the annual plan, applied at checkout; renews at $79.99. 14-day free trial, no card.",
+      "starts": "2026-11-15",
+      "ends": "2026-12-14",
+      "maker": "Tetsuro Mikami",
+      "makerUrl": "https://agentig.app",
+      "addedAt": "2026-12-01T23:11:02.000Z"
     },
     {
       "id": "agentscribe",

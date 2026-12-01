@@ -1,0 +1,19 @@
+{
+  "name": "SADFinder",
+  "url": "https://sadfinder.com/",
+  "platforms": [
+    "macOS"
+  ],
+  "category": "utilities",
+  "discount": "Lifetime $29",
+  "description": "A Mac file manager with folder tabs and a path bar you can type into.",
+  "prices": [
+    {
+      "plan": "Lifetime",
+      "before": 49,
+      "after": 29
+    }
+  ],
+  "starts": "2026-11-27",
+  "ends": "2026-12-01"
+}

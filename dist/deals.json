@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T06:53:33.614Z",
+  "updatedAt": "2026-11-30T23:10:50.934Z",
   "categories": [
     {
       "id": "ai",
@@ -149,6 +149,29 @@
       "addedAt": "2026-11-09T13:21:46.000Z"
     },
     {
+      "id": "ant-advanced-network-toolkit",
+      "name": "ANT - Advanced Network Toolkit",
+      "url": "https://www.anttoolkit.com/#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $34.30",
+      "description": "Native Mac app for network engineers and admins: VLAN switching, network scan, ping and traceroute in one place.",
+      "code": "BLACKFRIDAY26",
+      "prices": [
+        {
+          "plan": "One-time, 2 Macs",
+          "before": 49,
+          "after": 34.3
+        }
+      ],
+      "terms": "One-time purchase, no subscription. Enter code BLACKFRIDAY26 at checkout. 3-day free trial.",
+      "ends": "2026-12-01",
+      "icon": "https://www.anttoolkit.com/apple-touch-icon.png",
+      "addedAt": "2026-11-29T09:42:19.000Z"
+    },
+    {
       "id": "appgrid",
       "name": "AppGrid",
       "url": "https://appgridmac.com/pricing/",
@@ -171,6 +194,37 @@
       "ends": "2026-11-30",
       "icon": "https://appgridmac.com/wp-content/uploads/2026/03/app-icon.png",
       "addedAt": "2026-11-20T05:20:46.000Z"
+    },
+    {
+      "id": "apprankhero",
+      "name": "AppRankHero",
+      "url": "https://apprankhero.com/pricing?utm_source=boltai&utm_medium=deal&utm_campaign=black_friday_2026",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "developer",
+      "description": "Native Mac app for ASO that tracks your App Store and Google Play keyword ranks every morning, with keyword research and an MCP server.",
+      "discount": "30% off first year",
+      "code": "BLACKFRIDAY30",
+      "prices": [
+        {
+          "plan": "Pro yearly, first year",
+          "before": 49.99,
+          "after": 34.99
+        },
+        {
+          "plan": "Studio yearly, first year",
+          "before": 124.99,
+          "after": 87.49
+        }
+      ],
+      "ends": "2026-12-01",
+      "starts": "2026-11-25",
+      "terms": "Annual Pro and Studio plans, first year. Enter the code at checkout. Free plan for 1 app stays free. We are the makers.",
+      "maker": "DedalDev",
+      "makerUrl": "https://apprankhero.com",
+      "icon": "https://apprankhero.com/apprankhero-icon.png",
+      "addedAt": "2026-11-29T17:15:38.000Z"
     },
     {
       "id": "architect-room-scan-design",
@@ -221,6 +275,107 @@
       "makerUrl": "https://x.com/matteo_spada",
       "icon": "https://tryastro.app/icon.webp",
       "addedAt": "2026-11-23T10:00:18.000Z"
+    },
+    {
+      "id": "atat",
+      "name": "AtAt",
+      "url": "https://atatapp.com/black-friday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "ai",
+      "description": "Call in your own AI anywhere on macOS with @@, plus built-in screenshots, scrolling capture, OCR, clipboard history, selection bar, and voice dictation.",
+      "discount": "25% off Lifetime ($89)",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 119,
+          "after": 89
+        },
+        {
+          "plan": "Yearly (first year)",
+          "before": 59,
+          "after": 39
+        }
+      ],
+      "terms": "No code needed, applied automatically at checkout. Lifetime covers all your Macs and future updates; Yearly renews at $59/yr. 14-day free trial.",
+      "starts": "2026-11-24",
+      "ends": "2026-12-15",
+      "maker": "Xinyao Chen",
+      "makerUrl": "https://atatapp.com",
+      "icon": "https://atatapp.com/atat-logo-512.png",
+      "addedAt": "2026-11-28T02:32:31.000Z"
+    },
+    {
+      "id": "atzuno-photo-video-cleaner-mac",
+      "name": "Atzuno: Photo & Video Cleaner for Mac",
+      "url": "https://www.atzuno.com/go/gh-1128-bf-boltai/mac-photo-cleaner/",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "design",
+      "description": "Finds duplicate photos in folders, Photos, Lightroom Classic and Capture One and deletes them safely. Clean your first 100 photos free.",
+      "discount": "50% off",
+      "code": "BF50",
+      "prices": [
+        {
+          "plan": "Pay once",
+          "before": 14.99,
+          "after": 7.49
+        }
+      ],
+      "terms": "The Buy button on atzuno.com applies the code. Half price on the Mac App Store too, no code needed. macOS 15 or later.",
+      "starts": "2026-11-25",
+      "ends": "2026-12-06",
+      "maker": "Caddora",
+      "makerUrl": "https://caddora.ie",
+      "icon": "https://www.atzuno.com/mac-photo-cleaner/press/icon-512.png",
+      "addedAt": "2026-11-29T10:50:33.000Z"
+    },
+    {
+      "id": "atzuno-photo-video-cleaner",
+      "name": "Atzuno: Photo & Video Cleaner",
+      "url": "https://www.atzuno.com/go/gh-1128-bf-boltai/phone/",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "design",
+      "description": "Frees iPhone storage safely: duplicates, blurry photos, old screenshots and big videos, with the space each clean-up frees shown first.",
+      "discount": "50% off one-time unlock",
+      "terms": "€15.99 → €7.99 in the app: View all plans, then Buy once. No code needed. Subscriptions are unchanged. iOS 17 or later.",
+      "starts": "2026-11-25",
+      "ends": "2026-12-06",
+      "maker": "Caddora",
+      "makerUrl": "https://caddora.ie",
+      "icon": "https://www.atzuno.com/phone/press/icon-512.png",
+      "addedAt": "2026-11-29T10:50:33.000Z"
+    },
+    {
+      "id": "atzuno-safe-data-cleaner",
+      "name": "Atzuno Safe Data Cleaner",
+      "url": "https://www.atzuno.com/go/gh-1128-bf-boltai/safe-data-cleaner/",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "Mac cleaner that shows what is safe to delete. Every item is rated Safe, Review, Backup recommended or Protected; nothing goes until you approve it.",
+      "discount": "50% off",
+      "code": "BF50",
+      "prices": [
+        {
+          "plan": "One-time licence",
+          "before": 24.99,
+          "after": 12.49
+        }
+      ],
+      "terms": "The Buy button on atzuno.com applies the code. Subscriptions are unchanged. macOS 15 or later.",
+      "starts": "2026-11-25",
+      "ends": "2026-12-06",
+      "maker": "Caddora",
+      "makerUrl": "https://caddora.ie",
+      "icon": "https://www.atzuno.com/press/icon-512.png",
+      "addedAt": "2026-11-29T10:50:33.000Z"
     },
     {
       "id": "audiobo",
@@ -362,6 +517,56 @@
       "maker": "DedalDev",
       "makerUrl": "https://privatebabymonitor.com",
       "addedAt": "2026-11-25T02:19:09.000Z"
+    },
+    {
+      "id": "babyanalytic",
+      "name": "BabyAnalytic",
+      "url": "https://babyanalytic.com/black-friday-2026/",
+      "platforms": [
+        "iOS",
+        "watchOS"
+      ],
+      "category": "health",
+      "description": "Baby tracker: feeds, sleep and diapers in one tap, timers, charts, a pediatrician report and partner sharing through iCloud.",
+      "discount": "50% off Pro Lifetime",
+      "prices": [
+        {
+          "plan": "Pro Lifetime",
+          "before": 49.99,
+          "after": 24.99
+        }
+      ],
+      "terms": "Free download. Pro Lifetime is a one-time purchase, price applied on the App Store, no code needed.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/df/8b/c2/df8bc27f-3df4-77af-b4fc-11bd6a3c24db/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "maker": "Sawir Studio",
+      "makerUrl": "https://sawirstudio.com",
+      "addedAt": "2026-11-29T10:49:17.000Z"
+    },
+    {
+      "id": "back-pocket",
+      "name": "Back Pocket",
+      "url": "https://apps.apple.com/app/id6765919320",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "productivity",
+      "description": "Save TikToks, Reels and any link from the share sheet into pockets you pick. No account, no subscription, no AI sorting.",
+      "discount": "60% off lifetime Pro",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 4.99,
+          "after": 1.99
+        }
+      ],
+      "terms": "Free app with 40 saves; Pro is a one-time unlock (unlimited saves, iCloud sync, custom pockets, notes, reminders).",
+      "starts": "2026-11-30",
+      "ends": "2026-12-01",
+      "maker": "RottenTooth Labs",
+      "makerUrl": "https://rottentoothlabs.com",
+      "addedAt": "2026-11-28T02:19:10.000Z"
     },
     {
       "id": "backdrop",
@@ -919,6 +1124,55 @@
       "addedAt": "2026-11-09T13:16:05.000Z"
     },
     {
+      "id": "cinenotch",
+      "name": "CineNotch",
+      "url": "https://cinenotch.cam/?ref=mac-black-friday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Docks Picture in Picture into your MacBook’s notch so the video isn’t over your work.",
+      "discount": "Launch price $10.49",
+      "code": "BLACKFRIDAY30",
+      "prices": [
+        {
+          "plan": "One-time license",
+          "before": 14.99,
+          "after": 10.49
+        }
+      ],
+      "terms": "72-hour free trial, then $14.99. Code BLACKFRIDAY30. Ends Nov 30, 23:59 Bucharest.",
+      "starts": "2026-11-29",
+      "ends": "2026-11-30",
+      "maker": "Nikita Verba",
+      "makerUrl": "https://cinenotch.cam",
+      "icon": "https://cinenotch.cam/assets/icon-256.png",
+      "addedAt": "2026-11-29T11:11:56.000Z"
+    },
+    {
+      "id": "clean-house",
+      "name": "Clean House",
+      "url": "https://cleanhousemac.com/?utm_source=mac-black-friday#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Mac storage cleaner that explains every file before it goes: what made it, if it comes back, if it's safe. Trash-only, with undo.",
+      "discount": "Launch price $6.99",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 9.99,
+          "after": 6.99
+        }
+      ],
+      "terms": "One-time purchase, no subscription. Free to scan; first 5 GB of cleaning free. macOS 15+.",
+      "ends": "2026-12-01",
+      "maker": "Shiva Chandra",
+      "makerUrl": "https://cleanhousemac.com",
+      "addedAt": "2026-11-30T14:36:07.000Z"
+    },
+    {
       "id": "cleanclip",
       "name": "CleanClip",
       "url": "https://pricing.cleanclip.cc/src",
@@ -940,6 +1194,31 @@
       "starts": "2026-11-04",
       "terms": "BF2026; one-time purchase; 2026-11-04 to 2026-12-15",
       "addedAt": "2026-11-09T13:23:05.000Z"
+    },
+    {
+      "id": "clearpane",
+      "name": "Clearpane",
+      "url": "https://getclearpane.app/?utm_source=boltai-bf&utm_campaign=bf2026#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Activity Monitor in plain English: what's slowing your Mac in one sentence, every process explained, and whether it's safe to quit. All on your Mac.",
+      "discount": "Launch price $9",
+      "prices": [
+        {
+          "plan": "One-time, 2 Macs",
+          "before": 19,
+          "after": 9
+        }
+      ],
+      "terms": "No code, applied at checkout. One payment: 2 Macs, every update. Free check-up and a 7-day full trial first. $19 from Dec 2. macOS 14+.",
+      "starts": "2026-11-26",
+      "ends": "2026-12-01",
+      "maker": "Telman Gadimov",
+      "makerUrl": "https://getclearpane.app",
+      "icon": "https://getclearpane.app/img/clearpane-512.png",
+      "addedAt": "2026-11-29T10:48:41.000Z"
     },
     {
       "id": "cloister-ink",
@@ -968,6 +1247,40 @@
       "addedAt": "2026-11-15T07:06:37.000Z"
     },
     {
+      "id": "coffee",
+      "name": "Coffee",
+      "url": "https://coffeetext.app/#pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Native Markdown notes for Mac: plain .md files, sums answered beside the line, and meeting notes recorded with no bot in the call.",
+      "discount": "Launch price $24.50",
+      "prices": [
+        {
+          "plan": "Monthly (first month)",
+          "before": 4,
+          "after": 2.8
+        },
+        {
+          "plan": "Yearly (first year)",
+          "before": 35,
+          "after": 24.5
+        },
+        {
+          "plan": "Once, two years of updates",
+          "before": 95,
+          "after": 66.5
+        }
+      ],
+      "ends": "2026-12-08",
+      "starts": "2026-11-24",
+      "terms": "Taken off automatically at checkout, no code. 14-day free trial, no card.",
+      "makerUrl": "https://coffeetext.app",
+      "icon": "https://coffeetext.app/img/icon.png",
+      "addedAt": "2026-11-29T09:01:31.000Z"
+    },
+    {
       "id": "comic-weather",
       "name": "Comic Weather",
       "url": "https://comicweather.app/black-friday?ref=boltai",
@@ -990,6 +1303,29 @@
       "makerUrl": "https://comicweather.app",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ce/2e/05/ce2e05af-c444-746f-acc8-67b6368818f7/AppIcon-0-0-1x_U007ephone-0-1-85-220.png/512x512bb.jpg",
       "addedAt": "2026-11-11T02:10:20.000Z"
+    },
+    {
+      "id": "command-reopen",
+      "name": "Command Reopen",
+      "url": "https://apps.apple.com/redeem?ctx=offercodes&id=6757333924&code=BF2026",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "discount": "50% off Lifetime",
+      "description": "Makes native Cmd+Tab bring back minimized windows or open a new window when an app has none. No Accessibility permission needed.",
+      "code": "BF2026",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 9.99,
+          "after": 4.99
+        }
+      ],
+      "starts": "2026-11-27",
+      "ends": "2026-11-30",
+      "terms": "Mac App Store in-app purchase in ten selected regions. Expires Dec 1 at midnight Pacific time. USD prices shown.",
+      "addedAt": "2026-11-28T02:17:48.000Z"
     },
     {
       "id": "connectwizard",
@@ -1030,9 +1366,31 @@
       "addedAt": "2026-11-09T13:20:24.000Z"
     },
     {
+      "id": "copyfern",
+      "name": "Copyfern",
+      "url": "https://codethere.gumroad.com/l/Copyfern/CPFBF2026",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $12.99",
+      "description": "Native Mac clipboard manager that restarts capture if it stalls, with OCR search and secret detection.",
+      "code": "CPFBF2026",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 19.99,
+          "after": 12.99
+        }
+      ],
+      "ends": "2026-12-04",
+      "makerUrl": "https://copyfern.com",
+      "addedAt": "2026-11-29T23:11:35.000Z"
+    },
+    {
       "id": "copypasta",
       "name": "CopyPasta",
-      "url": "https://usecopypasta.com/#pricing",
+      "url": "https://usecopypasta.com",
       "platforms": [
         "macOS"
       ],
@@ -1060,6 +1418,31 @@
       "icon": "https://usecopypasta.com/images/apple-touch-icon.png",
       "ends": "2026-12-06",
       "addedAt": "2026-11-27T06:41:56.000Z"
+    },
+    {
+      "id": "core",
+      "name": "Core: Interval & HIIT Timer",
+      "url": "https://foca.work/core.html",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "health",
+      "discount": "Lifetime $7.99",
+      "description": "An interval timer for HIIT, Tabata, circuits and boxing, big, clear and easy to follow mid-workout.",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 14.99,
+          "after": 7.99
+        }
+      ],
+      "terms": "Automatically applied; no code needed. US price; other regions may vary.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Foca Studio",
+      "makerUrl": "https://foca.work/",
+      "icon": "https://foca.work/images/icon-core.png",
+      "addedAt": "2026-11-28T02:20:43.000Z"
     },
     {
       "id": "cotypist",
@@ -1262,6 +1645,31 @@
       "makerUrl": "https://vektramind.com",
       "icon": "https://daydare.app/apple-touch-icon.png",
       "addedAt": "2026-11-25T23:14:18.000Z"
+    },
+    {
+      "id": "dayfold",
+      "name": "Dayfold",
+      "url": "https://foca.work/dayfold.html",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "productivity",
+      "discount": "Lifetime $7.99",
+      "description": "Countdown and anniversary widgets for iPhone. Pin birthdays, trips and other moments as cards on your Home Screen and Lock Screen.",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 14.99,
+          "after": 7.99
+        }
+      ],
+      "terms": "Automatically applied; no code needed. US price; other regions may vary.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Foca Studio",
+      "makerUrl": "https://foca.work/",
+      "icon": "https://foca.work/images/icon-dayfold.png",
+      "addedAt": "2026-11-28T02:20:43.000Z"
     },
     {
       "id": "deckloud",
@@ -1605,6 +2013,29 @@
       "addedAt": "2026-11-09T13:18:24.000Z"
     },
     {
+      "id": "domenu",
+      "name": "Domenu: Recipe Saver & Planner",
+      "url": "https://domenu.kalifi.ai/recipe-app-no-subscription/?r=gh-longsee-bf",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "watchOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $0.99",
+      "description": "Offline-first recipe keeper, weekly meal planner, and aisle-sorted grocery list for iPhone, iPad, and Apple Watch. No account; imports Paprika.",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "after": 0.99
+        }
+      ],
+      "terms": "Free download (first 25 recipes free). Lifetime IAP is $0.99 through Nov 30. Automatic in-app discount, supports Family Sharing.",
+      "starts": "2026-11-24",
+      "ends": "2026-11-30",
+      "addedAt": "2026-11-28T02:21:32.000Z"
+    },
+    {
       "id": "dopy",
       "name": "Dopy",
       "url": "https://apps.apple.com/us/app/dopy-dopamine-detox-app/id6756252987",
@@ -1699,6 +2130,23 @@
       "addedAt": "2026-11-16T20:12:15.000Z"
     },
     {
+      "id": "eagerness",
+      "name": "Eagerness",
+      "url": "https://eagerness.ai/?ref=boltai",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "A private AI for conversations and writing that runs entirely on your Mac. Talk or type, make your own bots, write long. Works offline.",
+      "discount": "Launch price $69",
+      "terms": "Launched Nov 27, 2026. $69 once through Dec 2, then $99. No code. 7-day free trial, no account. Apple silicon, macOS 14+.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-02",
+      "maker": "Worth A Try LLC",
+      "makerUrl": "https://eagerness.ai",
+      "addedAt": "2026-11-29T10:49:34.000Z"
+    },
+    {
       "id": "earmix",
       "name": "Earmix",
       "url": "https://earmix.app/",
@@ -1719,6 +2167,43 @@
       "terms": "50% off with code BLACKFRIDAY50 at checkout through 1 Dec. Regular price $12.99. Released 3 Nov 2026. Pay once, free trial.",
       "ends": "2026-12-01",
       "addedAt": "2026-11-22T15:23:13.000Z"
+    },
+    {
+      "id": "easyswitch",
+      "name": "EasySwitch",
+      "url": "https://easyswitch.realbrain.cc/pricing",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "Software KVM: one keyboard and mouse across your Mac, Windows and Linux computers on the local network. Shared clipboard, file transfer, end-to-end encrypted.",
+      "discount": "34–51% off",
+      "prices": [
+        {
+          "plan": "Essentials, 3 computers",
+          "before": 29,
+          "after": 19
+        },
+        {
+          "plan": "Pro, 5 computers + second monitor",
+          "before": 49,
+          "after": 29
+        },
+        {
+          "plan": "Studio, 10 computers",
+          "before": 99,
+          "after": 49
+        },
+        {
+          "plan": "Business, 25 computers",
+          "before": 179,
+          "after": 99
+        }
+      ],
+      "terms": "Every plan at the price of the one below. No code needed, applied at checkout. One-time purchase. Free for two computers. Ends Nov 30, 23:59 UTC.",
+      "starts": "2026-11-27",
+      "ends": "2026-11-30",
+      "addedAt": "2026-11-29T09:41:41.000Z"
     },
     {
       "id": "email-me",
@@ -2094,6 +2579,32 @@
       "makerUrl": "https://float.gilla.fun/",
       "icon": "https://float.gilla.fun/icon.png",
       "addedAt": "2026-11-18T17:12:18.000Z"
+    },
+    {
+      "id": "foca",
+      "name": "Foca",
+      "url": "https://foca.work/",
+      "platforms": [
+        "macOS",
+        "iOS"
+      ],
+      "category": "productivity",
+      "discount": "Lifetime $7.99",
+      "description": "A calm Pomodoro timer for iPhone and Mac, with ambient sounds for focus and guided stretch breaks.",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 14.99,
+          "after": 7.99
+        }
+      ],
+      "terms": "Automatically applied; no code needed. US price; other regions may vary. Foca for iPhone and Foca for Mac are separate Lifetime purchases.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Foca Studio",
+      "makerUrl": "https://foca.work/",
+      "icon": "https://foca.work/images/icon-foca.png",
+      "addedAt": "2026-11-28T02:20:43.000Z"
     },
     {
       "id": "focusito",
@@ -2483,6 +2994,30 @@
       "addedAt": "2026-11-09T13:16:33.000Z"
     },
     {
+      "id": "infinity-monitor",
+      "name": "Infinity Monitor",
+      "url": "https://apps.apple.com/app/id894419406",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "Go off one edge of the screen and the pointer comes back from the opposite one: less hand travel, more speed.",
+      "discount": "50% off",
+      "prices": [
+        {
+          "plan": "App Store",
+          "before": 0.99,
+          "after": 0.49
+        }
+      ],
+      "terms": "One-time purchase on the App Store, no code needed. US price shown.",
+      "ends": "2026-12-01",
+      "starts": "2026-11-27",
+      "maker": "SOPONEXT",
+      "makerUrl": "https://soponext.com",
+      "addedAt": "2026-11-29T10:49:52.000Z"
+    },
+    {
       "id": "invoice-factory",
       "name": "Invoice Factory",
       "url": "https://apps.apple.com/us/app/id6744819252?utm_source=bolt-ai&utm_campaign=bfcm2026",
@@ -2657,6 +3192,31 @@
       "makerUrl": "https://juxtacode.app",
       "icon": "https://juxtacode.app/favicon/apple-touch-icon.png",
       "addedAt": "2026-11-09T13:25:17.000Z"
+    },
+    {
+      "id": "kanko",
+      "name": "Kanko",
+      "url": "https://getkanko.com/?utm_source=boltai&utm_medium=directory&utm_campaign=kanko-cyber-monday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "Mark part of your Mac screen with numbered dots and one note per dot. Kanko copies one prompt for your AI coding agent. Everything stays on your Mac.",
+      "discount": "Cyber Monday price $5",
+      "prices": [
+        {
+          "plan": "License (one-time)",
+          "before": 12,
+          "after": 5
+        }
+      ],
+      "terms": "No code, applied at checkout. Then the $12 launch price returns, and $19 after Dec 24. 14-day free trial, no account. Apple silicon, macOS 26 or newer.",
+      "starts": "2026-11-30",
+      "ends": "2026-12-04",
+      "maker": "Drew Schulz",
+      "makerUrl": "https://getkanko.com",
+      "icon": "https://getkanko.com/kanko-icon.png",
+      "addedAt": "2026-11-30T23:10:37.000Z"
     },
     {
       "id": "keygengo",
@@ -3252,6 +3812,32 @@
       "addedAt": "2026-11-09T13:16:05.000Z"
     },
     {
+      "id": "math-daily",
+      "name": "Math Daily",
+      "url": "https://getmathdaily.com/black-friday-2026/",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "education",
+      "description": "Daily mental math games: short rounds that keep arithmetic sharp, with streaks and progress.",
+      "discount": "50% off first year",
+      "prices": [
+        {
+          "plan": "Pro Yearly, first year",
+          "before": 29.99,
+          "after": 14.99
+        }
+      ],
+      "terms": "Free download. New subscribers only, the first year of Pro Yearly at half price. No code needed.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/19/07/1c/19071c31-9705-60e8-6b4d-85fd488b58f4/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "maker": "Sawir Studio",
+      "makerUrl": "https://sawirstudio.com",
+      "addedAt": "2026-11-29T10:49:17.000Z"
+    },
+    {
       "id": "meboki",
       "name": "Meboki",
       "url": "https://meboki.com/#pricing",
@@ -3398,6 +3984,55 @@
       "addedAt": "2026-11-12T17:09:50.000Z"
     },
     {
+      "id": "mouse-hider",
+      "name": "Mouse Hider",
+      "url": "https://apps.apple.com/app/id894419721",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "Hides the pointer after a pause, on a screen edge or with a shortcut, for a clean screen.",
+      "discount": "50% off",
+      "prices": [
+        {
+          "plan": "App Store",
+          "before": 0.99,
+          "after": 0.49
+        }
+      ],
+      "terms": "One-time purchase on the App Store, no code needed. US price shown.",
+      "ends": "2026-12-01",
+      "starts": "2026-11-27",
+      "maker": "SOPONEXT",
+      "makerUrl": "https://soponext.com",
+      "addedAt": "2026-11-29T10:49:52.000Z"
+    },
+    {
+      "id": "nearleaf",
+      "name": "Nearleaf",
+      "url": "https://nearleaf.page/faq",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
+      "category": "launch",
+      "description": "One note, always ready: open it and start typing, or doodle on the page beside it. Pro syncs your note between your devices, encrypted before it leaves.",
+      "discount": "Launch price $9.99 first year",
+      "prices": [
+        {
+          "plan": "Pro yearly, first year",
+          "after": 9.99
+        }
+      ],
+      "terms": "No code needed: new subscribers see the sale right in the iPhone and iPad app. Renews at $14.99 a year, and Pro works in the Mac app too.",
+      "starts": "2026-11-27",
+      "ends": "2026-11-30",
+      "maker": "Shreyansh Lodha",
+      "makerUrl": "https://nearleaf.page/about",
+      "addedAt": "2026-11-28T02:20:13.000Z"
+    },
+    {
       "id": "neotiler",
       "name": "NeoTiler",
       "url": "https://getneotiler.com/",
@@ -3449,6 +4084,37 @@
       "ends": "2026-12-02",
       "terms": "Nihongo Pro lifetime purchase. Automatic in-app discount; no code needed.",
       "addedAt": "2026-11-17T14:11:41.000Z"
+    },
+    {
+      "id": "ninety-days-habit-tracker",
+      "name": "Ninety Days: Habit Tracker",
+      "url": "https://ninety-days.app/en/",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "productivity",
+      "discount": "Up to 60% off Premium",
+      "description": "Build better habits, earn milestone badges, explore statistics and automatically log habits via Apple Health with AutoLog. Optimized for iPhone Duo.",
+      "code": "BLACK90M / BLACK90Y",
+      "prices": [
+        {
+          "plan": "Monthly Premium",
+          "before": 4.99,
+          "after": 1.99
+        },
+        {
+          "plan": "Yearly Premium",
+          "before": 29.99,
+          "after": 14.99
+        }
+      ],
+      "terms": "BLACK90M: first 3 months (new/returning). BLACK90Y: first year (all eligible). Discounts vary by region. Auto-renews at regular price unless canceled.",
+      "starts": "2026-11-27",
+      "ends": "2026-11-30",
+      "makerUrl": "https://x.com/AndreasSteinX",
+      "icon": "https://ninety-days.app/pics/90DAYS_LOGO_3.9_B.png",
+      "addedAt": "2026-11-28T02:18:40.000Z"
     },
     {
       "id": "notchet",
@@ -3659,6 +4325,31 @@
       "makerUrl": "https://x.com/okooo5km",
       "icon": "https://5km.tech/products/orchard/icon.png",
       "addedAt": "2026-11-16T14:11:06.000Z"
+    },
+    {
+      "id": "ouija-table",
+      "name": "Ouija Table",
+      "url": "https://apps.apple.com/app/id921379042",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "games",
+      "description": "An antique Ouija board for iPhone and iPad, with an inlaid walnut planchette. No ads.",
+      "discount": "70% off",
+      "prices": [
+        {
+          "plan": "App Store",
+          "before": 0.99,
+          "after": 0.29
+        }
+      ],
+      "terms": "One-time purchase on the App Store, no code needed. US price shown.",
+      "ends": "2026-12-01",
+      "starts": "2026-11-27",
+      "maker": "SOPONEXT",
+      "makerUrl": "https://soponext.com",
+      "addedAt": "2026-11-29T10:49:52.000Z"
     },
     {
       "id": "our-family-album",
@@ -3879,6 +4570,32 @@
       "addedAt": "2026-11-09T14:23:19.000Z"
     },
     {
+      "id": "par",
+      "name": "Par",
+      "url": "https://par.sawirstudio.com/black-friday-2026/",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "finance",
+      "description": "RPN financial calculator: TVM, loans, amortization, NPV, IRR, bonds, dates and statistics, with the stack always in sight.",
+      "discount": "60% off",
+      "prices": [
+        {
+          "plan": "One-time purchase",
+          "before": 4.99,
+          "after": 1.99
+        }
+      ],
+      "terms": "Paid App Store app, price applied on the App Store, no code needed.",
+      "starts": "2026-11-26",
+      "ends": "2026-11-30",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/1b/84/68/1b84689f-6643-52cc-2d59-4aa7a074a619/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "maker": "Sawir Studio",
+      "makerUrl": "https://sawirstudio.com",
+      "addedAt": "2026-11-29T10:49:17.000Z"
+    },
+    {
       "id": "parlo",
       "name": "Parlo",
       "url": "https://parlohub.com/black-friday",
@@ -3904,6 +4621,30 @@
       "starts": "2026-11-20",
       "ends": "2026-12-01",
       "addedAt": "2026-11-17T23:10:42.000Z"
+    },
+    {
+      "id": "pass-maker-wallet-pass",
+      "name": "Pass Maker - Wallet Pass",
+      "url": "https://apps.apple.com/us/app/pass-maker-wallet-pass/id6469374653",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "launch",
+      "description": "Create Apple Wallet passes: tickets, loyalty cards, coupons and boarding passes from a photo, a prompt, a template or a CSV guest list.",
+      "discount": "Launch price $19.99",
+      "prices": [
+        {
+          "plan": "Lifetime Pro",
+          "after": 19.99
+        }
+      ],
+      "terms": "One-time purchase. The sale price shows in the app and on the App Store, no code needed. US prices; local prices vary.",
+      "starts": "2026-11-28",
+      "ends": "2026-12-06",
+      "maker": "Swapnanil Dhol",
+      "makerUrl": "https://x.com/swapnanildhol",
+      "addedAt": "2026-11-28T02:33:09.000Z"
     },
     {
       "id": "paste",
@@ -3982,6 +4723,32 @@
       "starts": "2026-11-20",
       "ends": "2026-11-30",
       "addedAt": "2026-11-09T13:21:46.000Z"
+    },
+    {
+      "id": "pawlitics",
+      "name": "Pawlitics",
+      "url": "https://pawlitics.sawirstudio.com/black-friday-2026/",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "games",
+      "description": "Cozy cartoon politics game: govern a town of animals, balance the budget, pass bills past the council and win re-election.",
+      "discount": "40% off Full Game",
+      "prices": [
+        {
+          "plan": "Full Game",
+          "before": 4.99,
+          "after": 2.99
+        }
+      ],
+      "terms": "The first term is free. The Full Game is a one-time unlock, price applied on the App Store, no code needed.",
+      "starts": "2026-11-26",
+      "ends": "2026-12-01",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/3f/b0/c7/3fb0c74d-996c-bb32-3e4b-f2ae9a499d66/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "maker": "Sawir Studio",
+      "makerUrl": "https://sawirstudio.com",
+      "addedAt": "2026-11-29T10:49:17.000Z"
     },
     {
       "id": "pdf-pals",
@@ -4090,6 +4857,61 @@
       "addedAt": "2026-11-09T13:15:51.000Z"
     },
     {
+      "id": "pilot-flight-logbook",
+      "name": "Pilot – Flight Logbook",
+      "url": "https://appsthere.com/black-friday#pilot",
+      "platforms": [
+        "macOS",
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "other",
+      "description": "Pilot logbook with EASA and FAA rules on the same flights. Night time is computed from the route. Works offline.",
+      "discount": "33% off",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 29.99,
+          "after": 19.99
+        }
+      ],
+      "terms": "One-time Pro in-app purchase, covers Mac, iPhone and iPad. Applied automatically in the App Store, no code.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Rija Ratinahirana (AppsThere)",
+      "makerUrl": "https://appsthere.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/88/ee/03/88ee0320-cf59-5604-2c28-a54f9d2f8c1c/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T10:48:59.000Z"
+    },
+    {
+      "id": "pimosa",
+      "name": "Pimosa",
+      "url": "https://pimosa.app",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "audio-video",
+      "discount": "40% off",
+      "description": "36 offline tools to convert, compress and edit video, audio, images, GIFs and PDFs, plus a built-in AI agent. One-time purchase.",
+      "code": "BLACKFRIDAY40",
+      "prices": [
+        {
+          "plan": "Personal",
+          "before": 29,
+          "after": 17.4
+        },
+        {
+          "plan": "Plus",
+          "before": 49,
+          "after": 29.4
+        }
+      ],
+      "starts": "2026-11-10",
+      "ends": "2026-11-30",
+      "icon": "https://pimosa.app/icon-192.png",
+      "addedAt": "2026-11-28T02:41:36.000Z"
+    },
+    {
       "id": "pixel-pet-alarm",
       "name": "Pixel Pet Alarm",
       "url": "https://apps.apple.com/redeem?ctx=offercodes&id=6829358606&code=PIXELPETBF40",
@@ -4113,6 +4935,44 @@
       "makerUrl": "https://x.com/zhaozed1",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/ba/7d/32/ba7d32af-28cd-eda6-3a51-4ffb70b16582/AppIcon-1x_U007ephone-0-3-P3-85-220-0.png/512x512bb.jpg",
       "addedAt": "2026-11-19T09:35:17.000Z"
+    },
+    {
+      "id": "pizazoo",
+      "name": "Pizazoo",
+      "url": "https://pizazoo.com/pricing/",
+      "platforms": [
+        "macOS",
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "productivity",
+      "description": "Screenshot organizer for Mac, iPhone and iPad. Sorts screenshots into categories on your device and finds them by the text in them, with markup and redaction.",
+      "discount": "30% off",
+      "code": "BLACKFRIDAY30",
+      "prices": [
+        {
+          "plan": "Pro, 1 Mac",
+          "before": 15,
+          "after": 10.5
+        },
+        {
+          "plan": "Pro, 3 Macs",
+          "before": 25,
+          "after": 17.5
+        },
+        {
+          "plan": "Pro, 5 Macs",
+          "before": 35,
+          "after": 24.5
+        }
+      ],
+      "terms": "One-time purchase, no subscription; each plan includes iPhone and iPad. On the App Store, Pro is $9.99 instead of $14.99, no code.",
+      "starts": "2026-11-24",
+      "ends": "2026-12-01",
+      "maker": "Bazi",
+      "makerUrl": "https://pizazoo.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ed/f1/f0/edf1f054-b780-a9e6-8ed8-ffebb2560a88/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T09:41:59.000Z"
     },
     {
       "id": "placify",
@@ -4227,6 +5087,33 @@
       "makerUrl": "https://x.com/purelind",
       "icon": "https://pulsarmac.app/logo.svg",
       "addedAt": "2026-11-27T06:53:22.000Z"
+    },
+    {
+      "id": "purescribe",
+      "name": "PureScribe",
+      "url": "https://appsthere.com/black-friday#purescribe",
+      "platforms": [
+        "macOS",
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "productivity",
+      "description": "On-device speech to text for Mac and iPhone. Audio never leaves the device, no account, no subscription.",
+      "discount": "50% off",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 9.99,
+          "after": 4.99
+        }
+      ],
+      "terms": "One-time Pro in-app purchase, covers Mac, iPhone and iPad. Applied automatically in the App Store, no code.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Rija Ratinahirana (AppsThere)",
+      "makerUrl": "https://appsthere.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/ab/c7/f4/abc7f463-8aa9-ec78-4662-e2c5edb6c1fe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T10:48:59.000Z"
     },
     {
       "id": "qrgenie",
@@ -4406,6 +5293,87 @@
       "addedAt": "2026-11-16T02:41:09.000Z"
     },
     {
+      "id": "resizable-calculator-pro",
+      "name": "Resizable Calculator Pro",
+      "url": "https://apps.apple.com/app/id1421995280",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "A calculator you resize by dragging its corner, from tiny to full screen.",
+      "discount": "50% off",
+      "prices": [
+        {
+          "plan": "App Store",
+          "before": 1.99,
+          "after": 0.99
+        }
+      ],
+      "terms": "One-time purchase on the App Store, no code needed. US price shown.",
+      "ends": "2026-12-01",
+      "starts": "2026-11-27",
+      "maker": "SOPONEXT",
+      "makerUrl": "https://soponext.com",
+      "addedAt": "2026-11-29T10:49:52.000Z"
+    },
+    {
+      "id": "rewritebar",
+      "name": "RewriteBar",
+      "url": "https://rewritebar.com/black-friday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "writing",
+      "description": "AI writing assistant in the Mac menu bar. Fix grammar, rewrite, change tone and translate in any app with a shortcut, using your own API keys or local models.",
+      "discount": "50% off",
+      "code": "BF2026",
+      "prices": [
+        {
+          "plan": "Standard",
+          "before": 29,
+          "after": 14.5
+        },
+        {
+          "plan": "Pro",
+          "before": 59,
+          "after": 29.5
+        }
+      ],
+      "terms": "One-time license, no subscription. Code is applied automatically at checkout. Free trial available.",
+      "starts": "2026-11-02",
+      "ends": "2026-12-03",
+      "maker": "Mathias Michel",
+      "makerUrl": "https://rewritebar.com",
+      "addedAt": "2026-11-28T02:12:17.000Z"
+    },
+    {
+      "id": "rindraw",
+      "name": "Rindraw",
+      "url": "https://rindraw.com/black-friday-2026/",
+      "platforms": [
+        "iPadOS",
+        "iOS",
+        "macOS"
+      ],
+      "category": "design",
+      "description": "Drawing, painting and animation app. Strokes stay editable, and it opens .procreate and .psd files with their layers. 300+ brushes.",
+      "discount": "50% off",
+      "prices": [
+        {
+          "plan": "One-time purchase",
+          "before": 12.99,
+          "after": 6.49
+        }
+      ],
+      "terms": "One purchase covers iPad, iPhone and Mac. No subscription. Price applied on the App Store, no code needed.",
+      "starts": "2026-11-23",
+      "ends": "2026-12-01",
+      "maker": "Sawir Studio",
+      "makerUrl": "https://rindraw.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/0b/ed/30/0bed30d8-6398-7752-2eb0-1d40c5085280/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T10:49:17.000Z"
+    },
+    {
       "id": "roads-audio",
       "name": "Roads Audio",
       "url": "https://roadsaudio.com/black-friday",
@@ -4489,6 +5457,32 @@
       "addedAt": "2026-11-21T14:25:00.000Z"
     },
     {
+      "id": "rotara",
+      "name": "Rotara",
+      "url": "https://getrotara.app/?ref=bfcm",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $19",
+      "description": "Per-project workspaces for Mac: each project keeps its own windows, switched with a pie menu at your cursor. 14-day free trial.",
+      "prices": [
+        {
+          "plan": "Standard",
+          "before": 29,
+          "after": 19
+        },
+        {
+          "plan": "Lifetime",
+          "before": 49,
+          "after": 32
+        }
+      ],
+      "ends": "2026-12-15",
+      "terms": "One-time purchase. Early-bird pricing runs until Dec 31, 2026.",
+      "addedAt": "2026-11-28T02:17:17.000Z"
+    },
+    {
       "id": "rsstube",
       "name": "RSSTube",
       "url": "https://apps.apple.com/app/apple-store/id6828141995?pt=119343303&ct=bf26-boltai&mt=8",
@@ -4528,6 +5522,27 @@
       "starts": "2026-11-24",
       "terms": "Automatically applied to the one-time in-app purchase. No code needed. November 24–30, 2026.",
       "addedAt": "2026-11-09T13:23:44.000Z"
+    },
+    {
+      "id": "sadfinder",
+      "name": "SADFinder",
+      "url": "https://sadfinder.com/",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "discount": "Lifetime $29",
+      "description": "A Mac file manager with folder tabs and a path bar you can type into.",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "before": 49,
+          "after": 29
+        }
+      ],
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "addedAt": "2026-11-29T10:50:09.000Z"
     },
     {
       "id": "screen-folders",
@@ -4730,6 +5745,33 @@
       "addedAt": "2026-11-09T13:16:05.000Z"
     },
     {
+      "id": "seatally",
+      "name": "SeaTally – Sea Time Logbook",
+      "url": "https://appsthere.com/black-friday#seatally",
+      "platforms": [
+        "macOS",
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "other",
+      "description": "Sea time logbook for RYA Yachtmaster and USCG licences. Records passages by GPS and fills the CG-719S form.",
+      "discount": "33% off",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 29.99,
+          "after": 19.99
+        }
+      ],
+      "terms": "One-time Pro in-app purchase, covers Mac, iPhone and iPad. Applied automatically in the App Store, no code.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Rija Ratinahirana (AppsThere)",
+      "makerUrl": "https://appsthere.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/79/dc/b5/79dcb58d-f0cb-3476-22f9-c748e5d78a02/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T10:48:59.000Z"
+    },
+    {
       "id": "secretshot",
       "name": "SecretShot",
       "url": "https://secretshot.zorrinapps.com/#black-friday",
@@ -4837,6 +5879,33 @@
       "addedAt": "2026-11-25T02:58:59.000Z"
     },
     {
+      "id": "serviced",
+      "name": "Serviced – Maintenance Log",
+      "url": "https://appsthere.com/black-friday#serviced",
+      "platforms": [
+        "macOS",
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "utilities",
+      "description": "One offline maintenance log for home, car, boat and gear. Tasks come due by date or by hours and miles.",
+      "discount": "33% off",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 14.99,
+          "after": 9.99
+        }
+      ],
+      "terms": "One-time Pro in-app purchase, covers Mac, iPhone and iPad. Applied automatically in the App Store, no code.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Rija Ratinahirana (AppsThere)",
+      "makerUrl": "https://appsthere.com",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a3/85/a1/a385a136-9798-ac7e-b0af-457184411e42/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T10:48:59.000Z"
+    },
+    {
       "id": "shellhistory",
       "name": "ShellHistory",
       "url": "https://loshadki.app/shellhistory/",
@@ -4931,6 +6000,30 @@
       "starts": "2026-11-12",
       "terms": "BLACK2026FRIDAY50; automatically applied on the website; 2026-11-12 to 2026-12-01",
       "addedAt": "2026-11-09T13:20:24.000Z"
+    },
+    {
+      "id": "shymea-birth-chart-astrology",
+      "name": "Shymea: Birth Chart Astrology",
+      "url": "https://www.shymea.com/pricing/",
+      "platforms": [
+        "iOS"
+      ],
+      "category": "other",
+      "description": "Western astrology from your exact birth chart (NASA JPL DE442): compatibility, horary, astrocartography and an AI astrologer.",
+      "discount": "33% off first year",
+      "prices": [
+        {
+          "plan": "Premium yearly, first year",
+          "before": 89.99,
+          "after": 59.99
+        }
+      ],
+      "terms": "New subscribers on iPhone. Applied automatically in the App Store, no code. Renews at $89.99/year. US price, local prices vary.",
+      "ends": "2026-12-02",
+      "maker": "Shymea",
+      "makerUrl": "https://www.shymea.com",
+      "icon": "https://www.shymea.com/icon-512.png",
+      "addedAt": "2026-11-29T20:13:06.000Z"
     },
     {
       "id": "sidenotes",
@@ -5091,6 +6184,32 @@
       "makerUrl": "https://getskywall.app",
       "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/c2/1c/0b/c21c0b53-3546-d814-bff1-9ebc4fb2bbff/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
       "addedAt": "2026-11-24T05:18:20.000Z"
+    },
+    {
+      "id": "slap-alert",
+      "name": "Slap Alert",
+      "url": "https://slapalert.com/?ref=mac-black-friday",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "A pixel monkey in the Mac menu bar slaps a sticky note on screen for every sale.",
+      "discount": "50% off",
+      "code": "BLACKFRIDAY50",
+      "prices": [
+        {
+          "plan": "Unlock",
+          "before": 19,
+          "after": 9.5
+        }
+      ],
+      "terms": "Code BLACKFRIDAY50 at slapalert.com checkout through Nov 30, 11:59 PM ET. Plus tax where applicable.",
+      "starts": "2026-11-27",
+      "ends": "2026-11-30",
+      "maker": "Newt",
+      "makerUrl": "https://slapalert.com/",
+      "icon": "https://slapalert.com/assets/icon.png",
+      "addedAt": "2026-11-29T14:11:14.000Z"
     },
     {
       "id": "sleep-songs",
@@ -5299,6 +6418,29 @@
       "addedAt": "2026-11-10T02:18:13.000Z"
     },
     {
+      "id": "snaptrellis",
+      "name": "SnapTrellis",
+      "url": "https://snaptrellis.com/",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "Turns several Mac screenshots into one clear image with numbered steps, labels and arrows, ready to copy or share.",
+      "discount": "50% off",
+      "prices": [
+        {
+          "plan": "One-time unlock",
+          "before": 19.99,
+          "after": 9.99
+        }
+      ],
+      "terms": "U.S. Mac App Store price, no code needed. Free download; your first five merges are free.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "icon": "https://snaptrellis.com/assets/snaptrellis-icon.png",
+      "addedAt": "2026-11-29T09:06:44.000Z"
+    },
+    {
       "id": "snowwall",
       "name": "SnowWall",
       "url": "https://snowwall.app",
@@ -5341,6 +6483,30 @@
       "ends": "2026-12-01",
       "terms": "One-time purchase. $19.99 in the US App Store with code BW2026. Local prices vary. Ends December 1.",
       "addedAt": "2026-11-23T14:13:41.000Z"
+    },
+    {
+      "id": "sound-contour",
+      "name": "Sound Contour",
+      "url": "https://novafieldstudio.com/soundcontour/",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "audio-video",
+      "description": "System-wide equalizer for Mac with no audio driver: bass and treble, graphic and parametric EQ, 42 presets, and a preset for each headphone and app.",
+      "discount": "20% off",
+      "prices": [
+        {
+          "plan": "Pro (one-time)",
+          "before": 9.99,
+          "after": 7.99
+        }
+      ],
+      "terms": "Mac App Store price, no code. One-time in-app purchase; also unlocks the iPhone and iPad remote. 7-day free trial, no credit card.",
+      "starts": "2026-11-27",
+      "ends": "2026-11-30",
+      "maker": "NovaField Studio",
+      "makerUrl": "https://novafieldstudio.com",
+      "addedAt": "2026-11-29T09:01:05.000Z"
     },
     {
       "id": "spacebroom",
@@ -5406,6 +6572,34 @@
       "addedAt": "2026-11-22T16:19:04.000Z"
     },
     {
+      "id": "spiik",
+      "name": "Spiik",
+      "url": "https://spiik.io/promos/BLACKFRIDAY26",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
+      "category": "productivity",
+      "description": "AI voice recorder: transcribes meetings and lectures in 100+ languages, labels speakers, makes AI notes, summaries and flashcards",
+      "discount": "22% off first year",
+      "code": "BLACKFRIDAY26",
+      "prices": [
+        {
+          "plan": "Pro Yearly (first year)",
+          "before": 49.99,
+          "after": 38.99
+        }
+      ],
+      "terms": "App Store offer code for the yearly plan; the link opens the App Store with the code filled in. New and returning subscribers.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Fadel.io OU",
+      "makerUrl": "https://fadel.io",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/13/3f/d3/133fd3b4-0cce-683d-6a3a-355e4b8e92a0/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-28T02:33:27.000Z"
+    },
+    {
       "id": "sponge",
       "name": "Sponge",
       "url": "https://sponge.computer/pricing",
@@ -5429,6 +6623,35 @@
       "ends": "2026-12-02",
       "maker": "Hraness",
       "addedAt": "2026-11-19T09:43:06.000Z"
+    },
+    {
+      "id": "squish",
+      "name": "Squish",
+      "url": "https://apps.apple.com/app/apple-store/id6826825259?pt=129674688&ct=bf-boltai&mt=8",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $2.99",
+      "description": "Shrinks PDFs, scans and photos on iPhone and iPad to the exact size an upload form asks for (2 MB, 500 KB or any number) and keeps them readable, on device.",
+      "prices": [
+        {
+          "plan": "Squish Pro (one-time in-app purchase)",
+          "after": 2.99
+        },
+        {
+          "plan": "Squish Pro Family (one-time in-app purchase)",
+          "after": 4.99
+        }
+      ],
+      "terms": "Released 19 Nov 2026. Back to $4.99 ($8.99 Family) on Dec 4. One-time purchase, free download with a 7-day trial, no code. US prices; local prices vary.",
+      "starts": "2026-11-26",
+      "ends": "2026-12-03",
+      "maker": "Yet Another Engineer",
+      "makerUrl": "https://yetanotherengineer.com/apps/squish/",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/43/81/cf/4381cffb-3e66-d461-888a-50dc409b55f7/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T09:00:50.000Z"
     },
     {
       "id": "stepfinch",
@@ -5666,6 +6889,32 @@
       "addedAt": "2026-11-10T11:10:13.000Z"
     },
     {
+      "id": "swept",
+      "name": "Swept",
+      "url": "https://pizazoo.com/swept/",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "design",
+      "description": "Clean up your iPhone camera roll by swiping: keep or delete photos one at a time, then find duplicates and the biggest videos. All on your device.",
+      "discount": "40% off",
+      "prices": [
+        {
+          "plan": "Swept Pro",
+          "before": 4.99,
+          "after": 2.99
+        }
+      ],
+      "terms": "One-time in-app purchase, no subscription. No code: the sale price shows in the app. US price; other countries follow.",
+      "starts": "2026-11-24",
+      "ends": "2026-12-01",
+      "maker": "Bazi",
+      "makerUrl": "https://pizazoo.com/swept/",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/a7/68/8da76867-0e32-6a3f-ec6e-0e6a077c06fe/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-29T09:41:59.000Z"
+    },
+    {
       "id": "tablinker",
       "name": "TabLinker",
       "url": "https://apps.apple.com/us/app/tablinker-tabs-manager/id6758283574?platform=mac",
@@ -5759,6 +7008,34 @@
       "starts": "2026-11-16",
       "terms": "BF2026; 2026-11-16 to 2026-12-03",
       "addedAt": "2026-11-09T13:21:05.000Z"
+    },
+    {
+      "id": "teleprompter-ai",
+      "name": "Teleprompter AI",
+      "url": "https://teleprompter.so/promos/BLACKFRIDAY26",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
+      "category": "audio-video",
+      "description": "Teleprompter that scrolls your script while you record with the camera, follows your voice and adds captions",
+      "discount": "35% off first year",
+      "code": "BLACKFRIDAY26",
+      "prices": [
+        {
+          "plan": "Pro Yearly (first year)",
+          "before": 59.99,
+          "after": 38.99
+        }
+      ],
+      "terms": "App Store offer code for the yearly plan; the link opens the App Store with the code filled in. New and returning subscribers.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Fadel.io OU",
+      "makerUrl": "https://fadel.io",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/99/70/6e/99706e02-68e8-9a0b-b718-2fa1feb1635d/AppIcon-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-28T02:33:27.000Z"
     },
     {
       "id": "termalin",
@@ -6325,6 +7602,58 @@
       "addedAt": "2026-11-25T17:19:29.000Z"
     },
     {
+      "id": "vidcap",
+      "name": "VidCap",
+      "url": "https://vidcap.app/promos/BLACKFRIDAY26",
+      "platforms": [
+        "iOS",
+        "iPadOS",
+        "macOS"
+      ],
+      "category": "audio-video",
+      "description": "Accurate automatic captions and subtitles for your videos in seconds, styled for TikTok, Reels and Shorts",
+      "discount": "35% off first year",
+      "code": "BLACKFRIDAY26",
+      "prices": [
+        {
+          "plan": "Pro Yearly (first year)",
+          "before": 59.99,
+          "after": 38.99
+        }
+      ],
+      "terms": "App Store offer code for the yearly plan; the link opens the App Store with the code filled in. New and returning subscribers.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "maker": "Fadel.io OU",
+      "makerUrl": "https://fadel.io",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2e/3f/f5/2e3ff5b9-d4f3-4b8d-d0e3-d05486b237e1/AppIcon-0-0-1x_U007epad-0-1-0-sRGB-85-220.png/512x512bb.jpg",
+      "addedAt": "2026-11-28T02:33:27.000Z"
+    },
+    {
+      "id": "virtual-wall",
+      "name": "Virtual Wall",
+      "url": "https://apps.apple.com/app/id1091429244",
+      "platforms": [
+        "macOS"
+      ],
+      "category": "utilities",
+      "description": "Keeps the pointer on the screen you are using and lets it cross to the other monitor only when you want.",
+      "discount": "50% off",
+      "prices": [
+        {
+          "plan": "App Store",
+          "before": 0.99,
+          "after": 0.49
+        }
+      ],
+      "terms": "One-time purchase on the App Store, no code needed. US price shown.",
+      "ends": "2026-12-01",
+      "starts": "2026-11-27",
+      "maker": "SOPONEXT",
+      "makerUrl": "https://soponext.com",
+      "addedAt": "2026-11-29T10:49:52.000Z"
+    },
+    {
       "id": "voibe",
       "name": "Voibe",
       "url": "https://www.getvoibe.com/pricing/",
@@ -6678,6 +8007,31 @@
       "makerUrl": "https://www.apptorium.com",
       "icon": "https://www.apptorium.com/shared/workspaces.png",
       "addedAt": "2026-11-20T20:43:17.000Z"
+    },
+    {
+      "id": "xeos-external-display-desktop",
+      "name": "XeOS: External Display Desktop",
+      "url": "https://apps.apple.com/redeem?ctx=offercodes&id=6758286241&code=XEOSREDDIT",
+      "platforms": [
+        "iOS",
+        "iPadOS"
+      ],
+      "category": "launch",
+      "discount": "Launch price $29.99",
+      "description": "Desktop mode for iPhone and iPad: windows, files, mouse and keyboard and a real browser on any monitor, TV or projector.",
+      "code": "XEOSREDDIT",
+      "prices": [
+        {
+          "plan": "Lifetime",
+          "after": 29.99
+        }
+      ],
+      "terms": "Free download with 7-day trial; lifetime unlock is an in-app purchase. Redeem the App Store offer code.",
+      "starts": "2026-11-27",
+      "ends": "2026-12-01",
+      "makerUrl": "https://desktopmodeiphone.com/",
+      "icon": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/5b/94/93/5b9493e1-6d60-258e-1f16-8bb80fcba345/Placeholder.mill/512x512bb.png",
+      "addedAt": "2026-11-28T02:32:50.000Z"
     },
     {
       "id": "y-pod",

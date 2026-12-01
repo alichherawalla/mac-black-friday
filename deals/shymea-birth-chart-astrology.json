@@ -1,0 +1,22 @@
+{
+  "name": "Shymea: Birth Chart Astrology",
+  "url": "https://www.shymea.com/pricing/",
+  "platforms": [
+    "iOS"
+  ],
+  "category": "other",
+  "description": "Western astrology from your exact birth chart (NASA JPL DE442): compatibility, horary, astrocartography and an AI astrologer.",
+  "discount": "33% off first year",
+  "prices": [
+    {
+      "plan": "Premium yearly, first year",
+      "before": 89.99,
+      "after": 59.99
+    }
+  ],
+  "terms": "New subscribers on iPhone. Applied automatically in the App Store, no code. Renews at $89.99/year. US price, local prices vary.",
+  "ends": "2026-12-02",
+  "maker": "Shymea",
+  "makerUrl": "https://www.shymea.com",
+  "icon": "https://www.shymea.com/icon-512.png"
+}

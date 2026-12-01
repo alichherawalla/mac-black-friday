@@ -1,0 +1,24 @@
+{
+  "name": "Atzuno Safe Data Cleaner",
+  "url": "https://www.atzuno.com/go/gh-1128-bf-boltai/safe-data-cleaner/",
+  "platforms": [
+    "macOS"
+  ],
+  "category": "utilities",
+  "description": "Mac cleaner that shows what is safe to delete. Every item is rated Safe, Review, Backup recommended or Protected; nothing goes until you approve it.",
+  "discount": "50% off",
+  "code": "BF50",
+  "prices": [
+    {
+      "plan": "One-time licence",
+      "before": 24.99,
+      "after": 12.49
+    }
+  ],
+  "terms": "The Buy button on atzuno.com applies the code. Subscriptions are unchanged. macOS 15 or later.",
+  "starts": "2026-11-25",
+  "ends": "2026-12-06",
+  "maker": "Caddora",
+  "makerUrl": "https://caddora.ie",
+  "icon": "https://www.atzuno.com/press/icon-512.png"
+}

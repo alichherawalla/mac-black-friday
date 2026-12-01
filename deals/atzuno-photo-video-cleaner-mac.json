@@ -1,0 +1,24 @@
+{
+  "name": "Atzuno: Photo & Video Cleaner for Mac",
+  "url": "https://www.atzuno.com/go/gh-1128-bf-boltai/mac-photo-cleaner/",
+  "platforms": [
+    "macOS"
+  ],
+  "category": "design",
+  "description": "Finds duplicate photos in folders, Photos, Lightroom Classic and Capture One and deletes them safely. Clean your first 100 photos free.",
+  "discount": "50% off",
+  "code": "BF50",
+  "prices": [
+    {
+      "plan": "Pay once",
+      "before": 14.99,
+      "after": 7.49
+    }
+  ],
+  "terms": "The Buy button on atzuno.com applies the code. Half price on the Mac App Store too, no code needed. macOS 15 or later.",
+  "starts": "2026-11-25",
+  "ends": "2026-12-06",
+  "maker": "Caddora",
+  "makerUrl": "https://caddora.ie",
+  "icon": "https://www.atzuno.com/mac-photo-cleaner/press/icon-512.png"
+}

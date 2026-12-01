@@ -1,0 +1,15 @@
+{
+  "name": "Kanko",
+  "url": "https://getkanko.com/?utm_source=boltai&utm_medium=directory&utm_campaign=kanko-cyber-monday",
+  "platforms": ["macOS"],
+  "category": "launch",
+  "description": "Mark part of your Mac screen with numbered dots and one note per dot. Kanko copies one prompt for your AI coding agent. Everything stays on your Mac.",
+  "discount": "Cyber Monday price $5",
+  "prices": [{ "plan": "License (one-time)", "before": 12, "after": 5 }],
+  "terms": "No code, applied at checkout. Then the $12 launch price returns, and $19 after Dec 24. 14-day free trial, no account. Apple silicon, macOS 26 or newer.",
+  "starts": "2026-11-30",
+  "ends": "2026-12-04",
+  "maker": "Drew Schulz",
+  "makerUrl": "https://getkanko.com",
+  "icon": "https://getkanko.com/kanko-icon.png"
+}

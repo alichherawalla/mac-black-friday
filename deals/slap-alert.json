@@ -1,0 +1,16 @@
+{
+  "name": "Slap Alert",
+  "url": "https://slapalert.com/?ref=mac-black-friday",
+  "platforms": ["macOS"],
+  "category": "utilities",
+  "description": "A pixel monkey in the Mac menu bar slaps a sticky note on screen for every sale.",
+  "discount": "50% off",
+  "code": "BLACKFRIDAY50",
+  "prices": [{ "plan": "Unlock", "before": 19, "after": 9.50 }],
+  "terms": "Code BLACKFRIDAY50 at slapalert.com checkout through Nov 30, 11:59 PM ET. Plus tax where applicable.",
+  "starts": "2026-11-27",
+  "ends": "2026-11-30",
+  "maker": "Newt",
+  "makerUrl": "https://slapalert.com/",
+  "icon": "https://slapalert.com/assets/icon.png"
+}

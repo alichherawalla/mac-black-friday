@@ -1,0 +1,21 @@
+{
+  "name": "SnapTrellis",
+  "url": "https://snaptrellis.com/",
+  "platforms": [
+    "macOS"
+  ],
+  "category": "utilities",
+  "description": "Turns several Mac screenshots into one clear image with numbered steps, labels and arrows, ready to copy or share.",
+  "discount": "50% off",
+  "prices": [
+    {
+      "plan": "One-time unlock",
+      "before": 19.99,
+      "after": 9.99
+    }
+  ],
+  "terms": "U.S. Mac App Store price, no code needed. Free download; your first five merges are free.",
+  "starts": "2026-11-27",
+  "ends": "2026-12-01",
+  "icon": "https://snaptrellis.com/assets/snaptrellis-icon.png"
+}

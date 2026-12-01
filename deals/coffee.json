@@ -1,0 +1,32 @@
+{
+  "name": "Coffee",
+  "url": "https://coffeetext.app/#pricing",
+  "platforms": [
+    "macOS"
+  ],
+  "category": "launch",
+  "description": "Native Markdown notes for Mac: plain .md files, sums answered beside the line, and meeting notes recorded with no bot in the call.",
+  "discount": "Launch price $24.50",
+  "prices": [
+    {
+      "plan": "Monthly (first month)",
+      "before": 4,
+      "after": 2.8
+    },
+    {
+      "plan": "Yearly (first year)",
+      "before": 35,
+      "after": 24.5
+    },
+    {
+      "plan": "Once, two years of updates",
+      "before": 95,
+      "after": 66.5
+    }
+  ],
+  "ends": "2026-12-08",
+  "starts": "2026-11-24",
+  "terms": "Taken off automatically at checkout, no code. 14-day free trial, no card.",
+  "makerUrl": "https://coffeetext.app",
+  "icon": "https://coffeetext.app/img/icon.png"
+}
